@@ -3,3 +3,34 @@
 
 /* Release and download pages: use the same site theme without changing the main-page layout. */
 .release-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:22px;flex-wrap:wrap}.release-heading h1{font-size:clamp(28px,4vw,42px);margin:0 0 8px;letter-spacing:-.7px}.release-subtitle{margin:0;color:var(--muted);line-height:1.65}.release-meta{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.release-screenshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}.release-screenshots figure{margin:0;min-width:0}.release-screenshots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.2)}.release-screenshots figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:8px}.release-card{display:flex;align-items:flex-start;gap:18px;justify-content:space-between;padding:20px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.035);margin:12px 0}.release-card h3{margin:0 0 5px}.release-card p{margin:4px 0 10px}.release-card .release-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.release-docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.release-note{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:10px;padding:14px 16px;color:#d4dae1;line-height:1.7}.release-feature-list{columns:2;column-gap:34px}.release-feature-list li{break-inside:avoid;margin-bottom:5px}.page-tabs .tab{text-decoration:none;display:inline-flex;align-items:center}.section.active .card:last-child{margin-bottom:18px}@media(max-width:800px){.release-screenshots{grid-template-columns:1fr}.release-card{flex-direction:column}.release-feature-list{columns:1}.release-heading{display:block}}
+
+
+/* BETA 2.0 homepage and release presentation. */
+.hero-tags{margin-top:18px!important}
+.latest-release-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,1.05fr);gap:26px;align-items:center}
+.latest-release-copy h2{font-size:clamp(30px,4vw,42px);margin:0 0 10px;letter-spacing:-.7px}
+.latest-release-copy .release-subtitle{max-width:650px}
+.release-actions{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:16px}
+.release-small-note{font-size:13px;margin-bottom:0}
+.latest-release-image{position:relative;display:block;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:11px;background:#10151b}
+.latest-release-image img{display:block;width:100%;height:auto}
+.latest-release-image span{position:absolute;left:0;right:0;bottom:0;padding:12px 15px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font-weight:650}
+.section-heading-row{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.section-heading-row h2{margin-bottom:3px}
+.section-heading-row p{margin-top:5px}
+.text-link{color:#d6e2f0;text-decoration:none;font-size:14px}
+.text-link:hover{text-decoration:underline}
+.home-screenshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.home-screenshot{display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.035);text-decoration:none;color:var(--text)}
+.home-screenshot img{display:block;width:100%;height:auto;aspect-ratio:1.48;object-fit:contain;object-position:top;background:#080a0e}
+.home-screenshot span{display:block;padding:11px 13px;font-size:14px;font-weight:650}
+.current-download-card{border-color:rgba(185,199,216,.35)}
+.download-preview{display:grid;grid-template-columns:minmax(240px,.85fr) minmax(0,1fr);align-items:center;gap:22px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.download-preview img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:9px}
+.download-preview h3{margin-top:0}
+.release-screenshots-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.release-screenshots figure a{display:block}
+.release-screenshots figcaption strong{color:#e8edf3}
+.release-note{margin:14px 0}
+@media(max-width:900px){.latest-release-card{grid-template-columns:1fr}.latest-release-image{max-width:100%}.release-screenshots-three{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.home-screenshot-grid,.release-screenshots-three{grid-template-columns:1fr}.download-preview{grid-template-columns:1fr}.latest-release-copy .release-actions .button{width:100%}}

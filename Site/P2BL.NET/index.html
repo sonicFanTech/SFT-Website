@@ -1,17 +1,75 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Portal 2 BETA Launcher — an independent Windows research and preservation project."><title>Portal 2 BETA Launcher</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Portal 2 BETA Launcher 2.0.31-11.4.802 — BETA 2.0. Download the latest Windows installer and view screenshots."><title>Portal 2 BETA Launcher — BETA 2.0</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="topbar"><a class="brand" href="#home" data-home aria-label="P2BL Home"><img src="assets/P2BL_Logo.png" alt="Portal 2 BETA Launcher"></a><nav class="toplinks"><a href="join-PSBR.html">Join PSBR Discord</a><a href="https://github.com/sonicFanTech/Portal-2-BETA-Launcher---Windows" target="_blank" rel="noopener">GitHub Repo</a></nav></header>
-<nav class="tabs" aria-label="P2BL Sections"><button class="tab" data-target="about">About P2BL</button><button class="tab" data-target="features">Features List</button><button class="tab" data-target="tech">Program Tech Info</button><button class="tab" data-target="eulas">EULAs</button><a class="tab" href="Downloads.html">Downloads</a></nav>
+<nav class="tabs" aria-label="P2BL Sections"><button class="tab" data-target="about">About P2BL</button><button class="tab" data-target="features">Features List</button><button class="tab" data-target="tech">Program Info</button><button class="tab" data-target="eulas">EULAs</button><a class="tab" href="Downloads.html">Downloads</a></nav>
 <main>
-<section id="home" class="section"><div class="hero"><div><img src="assets/P2BL_Logo.png" alt="P2BL"><h1>Portal 2 BETA Launcher</h1><p>An independent Windows project for Portal 2 beta research, testing, preservation, and exploration.</p><p style="margin-top:15px"><span class="pill">R-2 in development</span><span class="pill">Windows</span><span class="pill">PSBR</span></p></div></div><div class="grid"><div class="card"><h2>Welcome</h2><p>P2BL is a dedicated launcher and research-oriented project built around historical Portal 2 development builds. R-2 is the current major development line and is a substantial continuation of the original R-1 prototype.</p><button class="button" onclick="showTab('about')">About P2BL</button> <a class="button secondary" href="Downloads.html">Browse Downloads</a></div><div class="card"><h2>Portal Series BETA Research</h2><div class="psbr"><img src="assets/PSBR_Logo.png" alt="PSBR logo"><p>PSBR is the community/research environment associated with P2BL. Visit the Discord to discuss beta research, preservation, technical findings, and related projects.</p></div><a class="button secondary" href="join-PSBR.html">Join PSBR Discord</a></div></div></section>
-<section id="about" class="section"><div class="card"><h2>About P2BL</h2><p>Portal 2 BETA Launcher (P2BL) is an independent Windows desktop project focused on historical Portal 2 beta research, preservation, testing, experimentation, and exploration.</p><p>P2BL began as the R-1 prototype and is now being substantially redeveloped as R-2. The project is closely associated with the Portal Series BETA Research (PSBR) community.</p><div class="notice">P2BL is an independent fan/research project and is not official Valve software.</div></div><div class="grid"><div class="card"><h3>Project</h3><p><strong>Creator / developer:</strong> sonic Fan Tech</p><p><strong>Platform:</strong> Microsoft Windows</p><p><strong>Current development:</strong> R-2</p><p><strong>Community:</strong> Portal Series BETA Research</p></div><div class="card"><h3>History</h3><p>R-1 established the original launcher concept. R-2 is a substantial redevelopment with a rebuilt presentation and expanded project ecosystem.</p></div></div><div class="card"><h3>Project Artwork</h3><div class="grid"><div><p class="status">R-1 / older UI</p><img class="shot" src="assets/Old_UI.png" alt="P2BL older UI"></div><div><p class="status">R-2 / new UI</p><img class="shot" src="assets/New_UI.png" alt="P2BL new UI"></div></div></div></section>
-<section id="features" class="section"><div class="card"><h2>Features by Release</h2><p>Feature lists are organized by release so you can see which capabilities belong to each version. Open a build page for its feature overview, screenshots, download link, and release documents.</p><div class="grid three"><div class="card"><p class="status">Original release</p><h3>R-1</h3><p>The original P2BL prototype, including beta build scanning, direct launching, Steam shortcuts, bundled fixes, and the port-forwarding helper.</p><a class="button secondary" href="Downloads/R-1.html">R-1 Features</a></div><div class="card"><p class="status">R-2 BETA 1</p><h3>2.025.2-9.29.201-B</h3><p>The first public R-2 beta with the rebuilt GUI and expanded launcher/build-management architecture.</p><a class="button secondary" href="Downloads/R-2/2.025.2-9.29.201.html">BETA 1 Features</a></div><div class="card"><p class="status">Current release</p><h3>2.0.30-2.10.6.757</h3><p>BETA 1.1 adds the tested download/hash workflow, updated No-Steam fix installation, Extra Tools, and the rebuilt in-game overlay with screenshot preview.</p><a class="button" href="Downloads/R-2/2.0.30-2.10.6.757.html">BETA 1.1 Features</a></div></div></div></section>
-<section id="tech" class="section"><div class="card"><h2>Program Technical Information</h2><div class="grid"><div><h3>Application</h3><ul><li>Windows desktop application.</li><li>Main launcher written in C#.</li><li>Native C++ components for the overlay system.</li><li>Developed with Microsoft Visual Studio.</li></ul></div><div><h3>Architecture</h3><ul><li>Main launcher GUI.</li><li>P2BOverlayUIHandler native overlay component.</li><li>Ex-onP2B-UIHandoler.exe helper component.</li><li>Resource and saved-data directories.</li></ul></div></div><h3>Known project paths</h3><pre>Resources/C-Maps/&lt;build&gt;
-Resources/Mods/&lt;build&gt;
-Resources/SavedData/Settings.GL
-bin/DLLs/
-bin/3RD-Party-Tools/
-1st-Party-Tools/SBSPE/
-1st-Party-Tools/bsp2vmf-SDT/</pre><h3>Known custom formats</h3><p><span class="pill">.RBGIFormat</span><span class="pill">.SSDA</span><span class="pill">.SBGL</span><span class="pill">.SBL</span><span class="pill">.GL</span></p><h3>Related first-party projects</h3><p>SBSPE, bsp2vmf-SDT, and RBGIFormat-related tooling are part of the wider research/tool ecosystem discussed alongside P2BL.</p><h3>Third-party software</h3><p>7-Zip is a known third-party tool associated with the project. Third-party software remains governed by its own licenses.</p></div></section>
+<section id="home" class="section">
+  <div class="hero">
+    <div>
+      <img src="assets/P2BL_Logo.png" alt="Portal 2 BETA Launcher">
+      <h1>Portal 2 BETA Launcher</h1>
+      <p>A dedicated Windows launcher for exploring, organizing, and working with locally stored Portal 2 beta builds.</p>
+      <p class="hero-tags"><span class="pill">BETA 2.0 now available</span><span class="pill">Windows 10 / 11</span><span class="pill">Portal Series BETA Research</span></p>
+    </div>
+  </div>
+
+  <div class="card latest-release-card">
+    <div class="latest-release-copy">
+      <p class="status">Latest release · R-2 BETA 2.0</p>
+      <h2>2.0.31-11.4.802</h2>
+      <p class="release-subtitle">A major update to Portal 2 BETA Launcher, bringing a refreshed interface together with improved build management, launch options, networking tools, debugging utilities, and updated About and Settings pages.</p>
+      <div class="release-meta"><span class="pill">BETA 2.0</span><span class="pill">Windows 10 / 11</span><span class="pill">Setup installer</span></div>
+      <div class="release-actions">
+        <a class="button" href="https://github.com/sonicFanTech/Portal-2-BETA-Launcher---Windows/releases/download/V2.0.31-11.4.802-B2/P2BL_2.0.31-11.4.802.SETUP.exe" target="_blank" rel="noopener">Download BETA 2.0 Setup</a>
+        <a class="button secondary" href="Downloads/R-2/2.0.31-11.4.802.html">Full Release Details</a>
+      </div>
+      <p class="muted release-small-note">The setup installer is available now. A portable release is planned for a later update.</p>
+    </div>
+    <a class="latest-release-image" href="assets/Screenshots/R-2/2.0.31/Main-BuildMan.png" target="_blank" rel="noopener" aria-label="Open the BETA 2.0 Build Manager screenshot">
+      <img src="assets/Screenshots/R-2/2.0.31/Main-BuildMan.png" alt="Portal 2 BETA Launcher BETA 2.0 Build Manager">
+      <span>Build Manager</span>
+    </a>
+  </div>
+
+  <div class="card">
+    <div class="section-heading-row"><div><h2>BETA 2.0 Screenshots</h2><p class="muted">A look at the latest version of Portal 2 BETA Launcher.</p></div><a class="text-link" href="Downloads/R-2/2.0.31-11.4.802.html">View all release information →</a></div>
+    <div class="home-screenshot-grid">
+      <a class="home-screenshot" href="assets/Screenshots/R-2/2.0.31/Main-BuildMan.png" target="_blank" rel="noopener"><img src="assets/Screenshots/R-2/2.0.31/Main-BuildMan.png" alt="BETA 2.0 Build Manager"><span>Build Manager</span></a>
+      <a class="home-screenshot" href="assets/Screenshots/R-2/2.0.31/MP_Networking-Page.png" target="_blank" rel="noopener"><img src="assets/Screenshots/R-2/2.0.31/MP_Networking-Page.png" alt="BETA 2.0 Multiplayer Networking page"><span>Multiplayer Networking</span></a>
+      <a class="home-screenshot" href="assets/Screenshots/R-2/2.0.31/About_Page.png" target="_blank" rel="noopener"><img src="assets/Screenshots/R-2/2.0.31/About_Page.png" alt="BETA 2.0 About page"><span>About P2BL</span></a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Welcome</h2><p>Portal 2 BETA Launcher helps you keep historical Portal 2 builds organized and makes it easier to launch, compare, and explore the versions you have installed. BETA 2.0 brings more of the tools and information for beta research together in one place.</p><a class="button secondary" href="#about" onclick="showTab('about');return false;">About P2BL</a> <a class="button secondary" href="Downloads.html">Browse Downloads</a></div>
+    <div class="card"><h2>Portal Series BETA Research</h2><div class="psbr"><img src="assets/PSBR_Logo.png" alt="PSBR logo"><p>PSBR is the community associated with P2BL. Join the discussion about Portal beta research, preservation, discoveries, and related projects.</p></div><a class="button secondary" href="join-PSBR.html">Join PSBR Discord</a></div>
+  </div>
+</section>
+<section id="about" class="section"><div class="card"><h2>About P2BL</h2><p>Portal 2 BETA Launcher (P2BL) is an independent Windows desktop project focused on historical Portal 2 beta research, preservation, testing, experimentation, and exploration.</p><p>P2BL began as the R-1 prototype. R-2 brings a refreshed look and more tools for working with historical Portal 2 beta builds. The project is closely associated with the Portal Series BETA Research (PSBR) community.</p><div class="notice">P2BL is an independent fan/research project and is not official Valve software.</div></div><div class="grid"><div class="card"><h3>Project</h3><p><strong>Created by:</strong> sonic Fan Tech</p><p><strong>Platform:</strong> Microsoft Windows</p><p><strong>Current release:</strong> R-2 BETA 2.0</p><p><strong>Community:</strong> Portal Series BETA Research</p></div><div class="card"><h3>History</h3><p>R-1 established the original launcher concept. R-2 continues that idea with an updated interface and more tools for beta-build research.</p></div></div><div class="card"><h3>Project Artwork</h3><div class="grid"><div><p class="status">R-1 / older UI</p><img class="shot" src="assets/Old_UI.png" alt="P2BL older UI"></div><div><p class="status">R-2 / new UI</p><img class="shot" src="assets/New_UI.png" alt="P2BL new UI"></div></div></div></section>
+<section id="features" class="section">
+  <div class="card">
+    <h2>Features by Release</h2>
+    <p>Each release has its own page with an overview of what is included, screenshots, and its download.</p>
+    <div class="grid three">
+      <div class="card"><p class="status">Latest release · R-2 BETA 2.0</p><h3>2.0.31-11.4.802</h3><p>A refreshed launcher with expanded build management, launch options, networking tools, debugging utilities, and updated information and settings pages.</p><a class="button" href="Downloads/R-2/2.0.31-11.4.802.html">BETA 2.0 Details</a></div>
+      <div class="card"><p class="status">Previous release · R-2 BETA 1.1</p><h3>2.0.30-2.10.6.757</h3><p>Introduced the updated download and build-identification workflow, improved fix installation, Extra Tools, and the in-game overlay with screenshot preview.</p><a class="button secondary" href="Downloads/R-2/2.0.30-2.10.6.757.html">BETA 1.1 Details</a></div>
+      <div class="card"><p class="status">R-2 BETA 1</p><h3>2.025.2-9.29.201-B</h3><p>The first public R-2 beta, introducing the redesigned launcher and its core build discovery and management experience.</p><a class="button secondary" href="Downloads/R-2/2.025.2-9.29.201.html">BETA 1 Details</a></div>
+    </div>
+    <div class="release-card"><div><p class="status">Original release</p><h3>R-1</h3><p>The original P2BL prototype for finding, launching, and managing Portal 2 beta builds on Windows.</p></div><div class="release-actions"><a class="button secondary" href="Downloads/R-1.html">R-1 Details</a></div></div>
+  </div>
+</section>
+<section id="tech" class="section">
+  <div class="card">
+    <h2>Program Information</h2>
+    <p>Portal 2 BETA Launcher is a Windows desktop application for working with Portal 2 beta installations stored on your computer. It brings build discovery, launch settings, comparisons, downloads, screenshots, networking options, and useful project information together in one place.</p>
+    <div class="grid">
+      <div><h3>Supported Windows versions</h3><ul><li>Windows 10</li><li>Windows 11</li><li>Designed for use with locally stored Portal 2 beta builds.</li></ul></div>
+      <div><h3>What P2BL helps you do</h3><ul><li>Find and organize Portal 2 beta installations.</li><li>Choose a build and set up its launch options.</li><li>Keep notes and compare different builds.</li><li>Access networking and other research tools.</li></ul></div>
+    </div>
+    <h3>Portal 2 beta builds</h3>
+    <p>P2BL is intended for historical Portal 2 beta versions, including builds from the 2009–2011 development period. The builds you can use depend on which installations you have available and the requirements of each individual build.</p>
+    <div class="notice">P2BL is an independent fan/research project. It does not include or replace Portal 2, and it is not official Valve software.</div>
+  </div>
+</section>
 <section id="eulas" class="section"><div class="card"><h2>EULAs & Licenses</h2><p>First-party project EULAs and third-party license documents are listed below. Draft labels have been removed from the first-party documents and replaced with Version 1.0 documents for the website.</p><details open><summary>1st-Party EULAs & Licenses</summary><div><details><summary>P2BL EULA — Version 1.0</summary><div class="legal"><pre id="p2bl-eula"></pre></div><p><a href="docs/eulas/1st-party/P2BL_EULA-R-2-v1.0.txt" target="_blank">Open full EULA text</a></p></details><details><summary>SBSPE Custom EULA — Version 1.0</summary><div class="legal"><pre id="sbspe-eula"></pre></div><p><a href="docs/eulas/1st-party/SBSPE-Custom-EULA-v1.0.txt" target="_blank">Open full EULA text</a></p></details><details><summary>bsp2vmf-SDT Custom EULA — Version 1.0</summary><div class="legal"><pre id="sdt-eula"></pre></div><p><a href="docs/eulas/1st-party/bsp2vmf-SDT-Custom-EULA-v1.0.txt" target="_blank">Open full EULA text</a></p></details><details><summary>Portal 2 BETA Launcher GPL-3.0 — Legacy R-1</summary><div class="legal"><pre id="gpl-eula"></pre></div><p><a href="docs/eulas/1st-party/Portal2BetaLauncher-GPL-3.0.txt" target="_blank">Open full license text</a></p></details><details><summary>RBGIFormat MIT License</summary><div class="legal"><pre id="rgbi-eula"></pre></div><p><a href="docs/eulas/1st-party/RBGIFormat-MIT-License.txt" target="_blank">Open full license text</a></p></details></div></details><details><summary>3rd-Party EULAs / Licenses</summary><div><details><summary>7-Zip License v25.01</summary><div class="legal"><pre id="7zip-license"></pre></div><p><a href="docs/eulas/3rd-party/7-Zip License - v25.01.txt" target="_blank">Open full license text</a></p></details><details><summary>7-Zip License Notice</summary><div class="legal"><pre id="7zip-notice"></pre></div><p><a href="docs/eulas/3rd-party/7-Zip-License-Notice.txt" target="_blank">Open full notice</a></p></details></div></details><div class="notice" style="margin-top:16px">These website documents are project documentation, not legal advice. The governing license for a released build is the license distributed with that build.</div></div></section>
 </main><footer class="footer">Portal 2 BETA Launcher · P2BL · Independent fan/research project · Not official Valve software.</footer>
 <script src="script.js"></script><script src="eulas.js"></script></body></html>
