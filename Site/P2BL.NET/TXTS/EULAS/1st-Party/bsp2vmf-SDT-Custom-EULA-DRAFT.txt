@@ -1,0 +1,30 @@
+bsp2vmf-SDT — Source Decompiler Tool
+Custom EULA — Draft 0.1
+Copyright (c) 2026 sonic Fan Tech. All rights reserved.
+
+This document is a draft custom end-user license for the closed-source bsp2vmf-SDT project.
+The author may replace or revise this draft before a public release.
+
+1. License Grant
+The author grants the user a limited, non-exclusive, revocable license to use an authorized compiled copy of bsp2vmf-SDT for lawful personal, educational, testing, mapping, research, and development purposes.
+
+2. Closed Source
+The source code and private development materials are not licensed for redistribution.
+
+3. Redistribution
+Do not redistribute modified or repackaged binaries as official builds. Permission is required for redistribution of an authorized build unless a separate written license says otherwise.
+
+4. Reverse Engineering
+Nothing in this draft grants permission to reverse engineer, decompile, or disassemble the software beyond rights that cannot lawfully be restricted.
+
+5. Third-Party and Valve Properties
+Source, Portal, Valve, and other third-party names and assets belong to their respective owners. This tool is an independent project. Third-party libraries and assets remain under their own licenses.
+
+6. Warranty and Liability
+bsp2vmf-SDT is provided as-is, without warranty. The author is not responsible for data loss, corrupted map files, or any other damage arising from use. Maintain backups of source and output files.
+
+7. Termination
+This license terminates upon material violation of these terms.
+
+8. Draft Status
+This file is a draft and should be reviewed and replaced by the copyright holder before a final distribution.

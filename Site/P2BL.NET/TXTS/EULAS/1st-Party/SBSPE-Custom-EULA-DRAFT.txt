@@ -1,0 +1,30 @@
+SBSPE — Source BSP Explorer
+Custom EULA — Draft 0.1
+Copyright (c) 2026 sonic Fan Tech. All rights reserved.
+
+This document is a draft custom end-user license for the closed-source SBSPE project.
+The author may replace or revise this draft before a public SBSPE release.
+
+1. License Grant
+The author grants the user a limited, non-exclusive, revocable license to use an authorized compiled copy of SBSPE for personal, educational, testing, mapping, research, and other lawful purposes.
+
+2. Closed Source
+SBSPE source code is not licensed for redistribution. Source code, private development files, unreleased binaries, private symbols, and internal project materials may not be republished or redistributed without written permission from the copyright holder.
+
+3. Redistribution
+Do not redistribute modified or repackaged SBSPE binaries as though they were official releases. Redistribution of an authorized build requires the copyright holder's permission unless a separate written license says otherwise.
+
+4. Reverse Engineering
+Nothing in this draft grants permission to reverse engineer, decompile, or disassemble SBSPE beyond rights that cannot lawfully be restricted.
+
+5. Trademarks and Third-Party Content
+Valve, Source, Portal, and related marks are owned by their respective owners. SBSPE is an independent project. Third-party files bundled with SBSPE remain governed by their own licenses.
+
+6. Warranty and Liability
+SBSPE is provided as-is, without a warranty of any kind. The author is not responsible for data loss, corruption, or other damage resulting from use of the software. Users should maintain backups of important files.
+
+7. Termination
+This license terminates if the user materially violates its terms.
+
+8. Final Terms
+If any provision is unenforceable, the remaining provisions remain in effect. The copyright holder may publish a replacement EULA for a later SBSPE release.
